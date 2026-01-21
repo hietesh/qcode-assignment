@@ -1,8 +1,12 @@
 import { createBrowserRouter, type RouteObject } from "react-router";
-import App from "../App";
-import Home from "../views/Home";
-import Portfolio from "../views/PortFolio";
-import BlogDetail from "../components/BlogDetail";
+
+import { lazy } from "react";
+
+const App = lazy(() => import("../App"));
+const Home = lazy(() => import("../views/Home"));
+const Portfolio = lazy(() => import("../views/PortFolio"));
+const BlogDetail = lazy(() => import("../components/BlogDetail"));
+
 
 export const routeConfig : RouteObject [] = [
     {
